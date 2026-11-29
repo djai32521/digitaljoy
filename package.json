@@ -3,14 +3,14 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://djai32521.github.io/digitaljoy/",
+  "homepage": "https://djoy.shop/",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/deploy-nginx.ps1 -SkipBuild"
   },
   "dependencies": {
     "framer-motion": "^12.23.26",
